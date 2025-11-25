@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: nano_qdrant
+    ports:
+      - "6333:6333" # REST API 端口
+      - "6334:6334" # gRPC 端口 (高性能通信用)
+    volumes:
+      # 将容器内的数据映射到本地 WSL 目录，防止重启后数据丢失
+      - ./qdrant_data:/qdrant/storage
+    restart: always

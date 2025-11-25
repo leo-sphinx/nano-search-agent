@@ -1,0 +1,24 @@
+# AI & Models
+transformers==4.44.0
+sentence-transformers==3.0.0
+accelerate==0.33.0
+einops
+timm
+pillow
+
+# LangChain & Agent Ecosystem
+langchain==0.2.14
+langchain-community==0.2.12
+langgraph==0.2.4
+langchain-qdrant
+langchain-text-splitters
+
+# Web & API
+tavily-python
+httpx
+
+# Vector DB Client
+qdrant-client
+
+# UI
+chainlit
